@@ -13,15 +13,15 @@ import { DashLayout } from './layouts/DashLayout.jsx'
 const router = createBrowserRouter([
   {
     path: '/',
-    element: App(),
+    element: <App></App>,
     children: [
       {
         path: '/',
-        element: MainLayout(),
+        element: <MainLayout></MainLayout>,
         children: [
           {
             path: '/home',
-            element: Home(),
+            element: <Home></Home>,
           },
           {
             path: '/posts',
@@ -32,11 +32,11 @@ const router = createBrowserRouter([
       },
       {
         path: "/",
-        element: DashLayout(),
+        element: <DashLayout></DashLayout>,
         children: [
           {
             path: 'create',
-            element: Create(),
+            element: <Create></Create>,
           }
         ]
 
