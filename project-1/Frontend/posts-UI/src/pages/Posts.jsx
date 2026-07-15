@@ -1,9 +1,27 @@
-import { useState } from "react";
+import axios from "axios";
+import { useEffect, useState } from "react";
 
 
 export function Posts() {
     
     const [posts, setPosts] = useState([]);
+
+    useEffect(()=>{
+        try {
+
+            axios.get("http://localhost:3000/posts")
+            .then(res=>{
+                console.log(res);
+                
+            })
+            
+            
+        } catch (error) {
+            console.log('error fetch failed.');
+            throw error
+            
+        }
+    },[])
     
   return (
     <section className="min-h-screen bg-gray-100 px-4 py-10">
